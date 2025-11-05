@@ -1,0 +1,22 @@
+# Archivos y carpetas que no deben subirse
+
+# Dependencias
+/vendor/
+/node_modules/
+
+# Archivos de entorno y configuración
+.env
+.env.local
+config.php
+database.php
+
+# Archivos del editor o sistema
+.vscode/
+.idea/
+.DS_Store
+
+# Logs y temporales
+*.log
+/tmp/
+cache/
+*.bak

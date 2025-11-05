@@ -1,0 +1,115 @@
+Array
+(
+    [detalles] => Array
+        (
+            [id] => 5DP19249EA013693C
+            [intent] => CAPTURE
+            [status] => COMPLETED
+            [purchase_units] => Array
+                (
+                    [0] => Array
+                        (
+                            [reference_id] => default
+                            [amount] => Array
+                                (
+                                    [currency_code] => MXN
+                                    [value] => 13077.20
+                                )
+
+                            [payee] => Array
+                                (
+                                    [email_address] => sb-e3i8f30247751@business.example.com
+                                    [merchant_id] => MHVLE7PC4PYVC
+                                )
+
+                            [soft_descriptor] => PAYPAL *TEST STORE
+                            [shipping] => Array
+                                (
+                                    [name] => Array
+                                        (
+                                            [full_name] => John Doe
+                                        )
+
+                                    [address] => Array
+                                        (
+                                            [address_line_1] => Calle Juarez 1
+                                            [address_line_2] => Col. Cuauhtemoc
+                                            [admin_area_2] => Miguel Hidalgo
+                                            [admin_area_1] => Ciudad de Mexico
+                                            [postal_code] => 11580
+                                            [country_code] => MX
+                                        )
+
+                                )
+
+                            [payments] => Array
+                                (
+                                    [captures] => Array
+                                        (
+                                            [0] => Array
+                                                (
+                                                    [id] => 57Y77413YE996291D
+                                                    [status] => COMPLETED
+                                                    [amount] => Array
+                                                        (
+                                                            [currency_code] => MXN
+                                                            [value] => 13077.20
+                                                        )
+
+                                                    [final_capture] => 1
+                                                    [seller_protection] => Array
+                                                        (
+                                                            [status] => ELIGIBLE
+                                                            [dispute_categories] => Array
+                                                                (
+                                                                    [0] => ITEM_NOT_RECEIVED
+                                                                    [1] => UNAUTHORIZED_TRANSACTION
+                                                                )
+
+                                                        )
+
+                                                    [create_time] => 2025-10-14T21:56:33Z
+                                                    [update_time] => 2025-10-14T21:56:33Z
+                                                )
+
+                                        )
+
+                                )
+
+                        )
+
+                )
+
+            [payer] => Array
+                (
+                    [name] => Array
+                        (
+                            [given_name] => John
+                            [surname] => Doe
+                        )
+
+                    [email_address] => sb-hs43j4730247568@personal.example.com
+                    [payer_id] => EVF2B4AHAV6EL
+                    [address] => Array
+                        (
+                            [country_code] => MX
+                        )
+
+                )
+
+            [create_time] => 2025-10-14T21:56:26Z
+            [update_time] => 2025-10-14T21:56:33Z
+            [links] => Array
+                (
+                    [0] => Array
+                        (
+                            [href] => https://api.sandbox.paypal.com/v2/checkout/orders/5DP19249EA013693C
+                            [rel] => self
+                            [method] => GET
+                        )
+
+                )
+
+        )
+
+)
