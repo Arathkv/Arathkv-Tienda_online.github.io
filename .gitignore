@@ -1,22 +1,33 @@
-# Archivos y carpetas que no deben subirse
+# Sistema
+.DS_Store
+Thumbs.db
 
-# Dependencias
+# IDEs / editores
+/.idea
+/.vscode
+
+# Composer
 /vendor/
+composer.lock
+
+# Node
 /node_modules/
 
-# Archivos de entorno y configuración
+# Entornos y secretos
 .env
 .env.local
-config.php
-database.php
+.env.*.local
 
-# Archivos del editor o sistema
-.vscode/
-.idea/
-.DS_Store
-
-# Logs y temporales
+# Logs y bases de datos
 *.log
+*.sql
+*.sqlite
+
+# Build / cache
+/cache/
+/storage/framework/cache/
+storage/*.key
+
+# subidas temporales
+/uploads/
 /tmp/
-cache/
-*.bak
